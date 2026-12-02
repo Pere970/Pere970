@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/palou.dev-0f172a?style=flat&logo=googlechrome&logoColor=white)](https://palou.dev)
 [![HouseKeepr](https://img.shields.io/badge/housekeepr.app-7c3aed?style=flat&logo=vercel&logoColor=white)](https://housekeepr.app)
+[![x3](https://img.shields.io/badge/x3app.com-16a34a?style=flat&logo=googlechrome&logoColor=white)](https://x3app.com)
 [![Resume Editor](https://img.shields.io/badge/resume--editor-1a91f0?style=flat&logo=github&logoColor=white)](https://github.com/Pere970/resume-editor)
 
 </div>
@@ -14,7 +15,7 @@
 
 ### 👨‍💻 About me
 
-Software engineer based in Spain. I build full-stack products — currently focused on **[HouseKeepr](https://housekeepr.app)**, a coliving & flatmate management app (expenses, tasks, bookings, chat).
+Software engineer based in Spain. I build full-stack products — currently focused on **[HouseKeepr](https://housekeepr.app)**, a coliving & flatmate management app (expenses, tasks, bookings, chat), and **[x3](https://x3app.com)**, software for padel clubs to run leagues, rankings and tournaments.
 
 Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechanics. Now mostly writing Go backends and TypeScript frontends, with some Rust on the side.
 
@@ -27,6 +28,7 @@ More about me and my work at **[palou.dev](https://palou.dev)**.
 | Project | Description | Stack |
 |---------|-------------|-------|
 | **[HouseKeepr](https://housekeepr.app)** | Coliving management — split expenses, tasks, bookings & more | Go · Next.js · PostgreSQL |
+| **[x3](https://x3app.com)** | Padel club software — automated leagues, rankings & tournaments, with a native app for players | React · Capacitor · Supabase |
 | **[Resume Editor](https://github.com/Pere970/resume-editor)** | Free, local resume builder with live preview and pixel-perfect PDF export | Rust · Typst · Axum |
 | **[palou.dev](https://palou.dev)** | My personal website | — |
 
@@ -72,5 +74,5 @@ More about me and my work at **[palou.dev](https://palou.dev)**.
 ---
 
 <div align="center">
-  <sub>Building in public · <a href="https://palou.dev">palou.dev</a> · <a href="https://housekeepr.app">housekeepr.app</a></sub>
+  <sub>Building in public · <a href="https://palou.dev">palou.dev</a> · <a href="https://housekeepr.app">housekeepr.app</a> · <a href="https://x3app.com">x3app.com</a></sub>
 </div>
