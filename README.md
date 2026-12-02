@@ -4,7 +4,9 @@
 
 **Building products. Occasionally breaking things.**
 
+[![Website](https://img.shields.io/badge/palou.dev-0f172a?style=flat&logo=googlechrome&logoColor=white)](https://palou.dev)
 [![HouseKeepr](https://img.shields.io/badge/housekeepr.app-7c3aed?style=flat&logo=vercel&logoColor=white)](https://housekeepr.app)
+[![Resume Editor](https://img.shields.io/badge/resume--editor-1a91f0?style=flat&logo=github&logoColor=white)](https://github.com/Pere970/resume-editor)
 
 </div>
 
@@ -14,7 +16,9 @@
 
 Software engineer based in Spain. I build full-stack products — currently focused on **[HouseKeepr](https://housekeepr.app)**, a coliving & flatmate management app (expenses, tasks, bookings, chat).
 
-Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechanics. Now mostly writing Go backends and TypeScript frontends.
+Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechanics. Now mostly writing Go backends and TypeScript frontends, with some Rust on the side.
+
+More about me and my work at **[palou.dev](https://palou.dev)**.
 
 ---
 
@@ -23,6 +27,8 @@ Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechan
 | Project | Description | Stack |
 |---------|-------------|-------|
 | **[HouseKeepr](https://housekeepr.app)** | Coliving management — split expenses, tasks, bookings & more | Go · Next.js · PostgreSQL |
+| **[Resume Editor](https://github.com/Pere970/resume-editor)** | Free, local resume builder with live preview and pixel-perfect PDF export | Rust · Typst · Axum |
+| **[palou.dev](https://palou.dev)** | My personal website | — |
 
 ---
 
@@ -33,6 +39,7 @@ Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechan
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 **Frontend**
 
@@ -65,5 +72,5 @@ Previously spent time deep in Web3 — smart contracts, DeFi, DAOs, token mechan
 ---
 
 <div align="center">
-  <sub>Building in public · housekeepr.app</sub>
+  <sub>Building in public · <a href="https://palou.dev">palou.dev</a> · <a href="https://housekeepr.app">housekeepr.app</a></sub>
 </div>
